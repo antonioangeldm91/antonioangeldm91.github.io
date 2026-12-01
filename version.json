@@ -1,11 +1,19 @@
 {
-    "version":  "0.14.137",
-    "build":  207,
-    "fecha":  "2026-11-30",
+    "version":  "0.14.138",
+    "build":  208,
+    "fecha":  "2026-12-01",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Tarjetas de repaso eligiendo entre 4 opciones: con el botón de la lista (arriba), en vez de \"Mostrar respuesta\" salen cuatro opciones para la palabra que falta, con opciones falsas como las de un examen (otro número cercano, otro órgano, otro plazo, una palabra parecida del tema). Si fallas, la tarjeta vuelve a salir. El Test usa también esas opciones mejoradas.\n- Etiquetas: en \"Etiquetas...\" cada una tiene ahora un lápiz para cambiarle el nombre o el color y una papelera que pregunta antes de borrar (dice en cuántos archivos está). Al cambiar el nombre se actualiza en todos los archivos que la tenían.\n- Bienvenida: la primera vez que se abre Neptia con la biblioteca vacía salen tres pantallas que explican lo esencial y, si se quiere, se abre un documento de ejemplo para probar las herramientas en dos minutos (subrayar, escribir, añadir y estudiar).",
+    "notas":  "Novedades de esta version:\n- El zoom se recuerda por documento y por separado en vertical y en horizontal: al abrirlo o al girar el dispositivo vuelve el que tenia en esa orientacion (tambien con el zoom bloqueado).\n- Buscador de la biblioteca: en la pantalla principal busca en toda la biblioteca, y dentro de una carpeta solo en esa carpeta y sus subcarpetas. Además de por el nombre, encuentra por etiqueta, por la nota del archivo y por nombre de carpeta, y se pueden escribir varias palabras.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.138",
+                          "fecha":  "01/12/2026",
+                          "cambios":  [
+                                          "El zoom se recuerda por documento y por separado en vertical y en horizontal: al abrirlo o al girar el dispositivo vuelve el que tenia en esa orientacion (tambien con el zoom bloqueado).",
+                                          "Buscador de la biblioteca: en la pantalla principal busca en toda la biblioteca, y dentro de una carpeta solo en esa carpeta y sus subcarpetas. Además de por el nombre, encuentra por etiqueta, por la nota del archivo y por nombre de carpeta, y se pueden escribir varias palabras."
+                                      ]
+                      },
                       {
                           "version":  "0.14.137",
                           "fecha":  "30/11/2026",
@@ -114,18 +122,6 @@
                           "fecha":  "24/11/2026",
                           "cambios":  [
                                           "Arreglo urgente: la 0.14.119 se cerraba al abrirse en Android. Se quitan de momento los cambios de esa versión (modo Estudio / Día a día, \"Tu día\", dos dedos, aligerar trazos) hasta encontrar el fallo."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.119",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Lápiz \u003e \"Aligerar los trazos a mano\": quita los puntos que sobran de lo que ya estaba escrito en el documento (se ve igual y se puede deshacer).",
-                                          "\"Tu día\" (modo Día a día): tareas sin marcar de las notas fijadas o con fecha (se marcan con un toque; las atrasadas, primero) y botones para crear una nota o un evento sin salir del inicio.",
-                                          "Documentos muy anotados: ampliar con dos dedos y arrastrar para subrayar o seleccionar texto ya no repintan toda la página en cada movimiento.",
-                                          "Modo de uso: Estudio o Día a día. Se elige la primera vez y se cambia cuando se quiera (botón junto a \"Ordenar\" o menú \u003e Modo de uso). En Día a día se esconde lo de estudiar y el inicio enseña \"Tu día\": lo de hoy y los próximos días del calendario y las notas fijadas. No se borra nada.",
-                                          "Mover la página con dos dedos mientras se subraya o se dibuja: si el segundo dedo llegaba un poco tarde se ignoraba y se dibujaba en vez de mover. Ahora se reconoce por el movimiento y la página se mueve.",
-                                          "Escritura a mano: los trazos guardan muchos menos puntos (se ven igual), así las páginas muy escritas ocupan menos y van más fluidas."
                                       ]
                       }
                   ]
