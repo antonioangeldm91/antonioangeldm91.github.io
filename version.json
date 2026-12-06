@@ -1,11 +1,22 @@
 {
-    "version":  "0.14.138",
-    "build":  208,
-    "fecha":  "2026-12-01",
+    "version":  "0.14.140",
+    "build":  210,
+    "fecha":  "2026-12-06",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- El zoom se recuerda por documento y por separado en vertical y en horizontal: al abrirlo o al girar el dispositivo vuelve el que tenia en esa orientacion (tambien con el zoom bloqueado).\n- Buscador de la biblioteca: en la pantalla principal busca en toda la biblioteca, y dentro de una carpeta solo en esa carpeta y sus subcarpetas. Además de por el nombre, encuentra por etiqueta, por la nota del archivo y por nombre de carpeta, y se pueden escribir varias palabras.",
+    "notas":  "Novedades de esta version:\n- Exportar e imprimir: el subrayado tampoco aclara la letra en el PDF exportado (va en una capa que se mezcla con la pagina) ni en la imagen exportada; sobre fondo oscuro va por encima.\n- Subrayado sobre fondo oscuro: se detecta por zonas (una pagina oscura entera o solo un recuadro oscuro) y ahi el color se pinta por encima; tambien en las miniaturas y en los recortes de pagina.\n- Android: al elegir una pagina en \"Paginas (ver todas)\" la app se cerraba; ahora el salto se hace cuando la hoja de miniaturas ya se ha cerrado.\n- Doble toque (o doble clic) en una imagen puesta en la pagina: se abre en grande, con Editar y Recortar.\n- El subrayado ya no aclara la letra: el color queda por detras y el texto resalta.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.140",
+                          "fecha":  "06/12/2026",
+                          "cambios":  [
+                                          "Exportar e imprimir: el subrayado tampoco aclara la letra en el PDF exportado (va en una capa que se mezcla con la pagina) ni en la imagen exportada; sobre fondo oscuro va por encima.",
+                                          "Subrayado sobre fondo oscuro: se detecta por zonas (una pagina oscura entera o solo un recuadro oscuro) y ahi el color se pinta por encima; tambien en las miniaturas y en los recortes de pagina.",
+                                          "Android: al elegir una pagina en \"Paginas (ver todas)\" la app se cerraba; ahora el salto se hace cuando la hoja de miniaturas ya se ha cerrado.",
+                                          "Doble toque (o doble clic) en una imagen puesta en la pagina: se abre en grande, con Editar y Recortar.",
+                                          "El subrayado ya no aclara la letra: el color queda por detras y el texto resalta."
+                                      ]
+                      },
                       {
                           "version":  "0.14.138",
                           "fecha":  "01/12/2026",
@@ -115,13 +126,6 @@
                           "fecha":  "24/11/2026",
                           "cambios":  [
                                           "Android: la app se cerraba al abrirse (0.14.119 y 0.14.120). Al compilar se había colado sola una versión nueva (0.20.0) de la librería del lector de apuntes; se vuelve a la 0.19.1 y se deja fija."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.120",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Arreglo urgente: la 0.14.119 se cerraba al abrirse en Android. Se quitan de momento los cambios de esa versión (modo Estudio / Día a día, \"Tu día\", dos dedos, aligerar trazos) hasta encontrar el fallo."
                                       ]
                       }
                   ]
