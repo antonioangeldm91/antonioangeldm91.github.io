@@ -1,11 +1,18 @@
 {
-    "version":  "0.14.140",
-    "build":  210,
-    "fecha":  "2026-12-06",
+    "version":  "0.14.141",
+    "build":  211,
+    "fecha":  "2026-12-07",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Exportar e imprimir: el subrayado tampoco aclara la letra en el PDF exportado (va en una capa que se mezcla con la pagina) ni en la imagen exportada; sobre fondo oscuro va por encima.\n- Subrayado sobre fondo oscuro: se detecta por zonas (una pagina oscura entera o solo un recuadro oscuro) y ahi el color se pinta por encima; tambien en las miniaturas y en los recortes de pagina.\n- Android: al elegir una pagina en \"Paginas (ver todas)\" la app se cerraba; ahora el salto se hace cuando la hoja de miniaturas ya se ha cerrado.\n- Doble toque (o doble clic) en una imagen puesta en la pagina: se abre en grande, con Editar y Recortar.\n- El subrayado ya no aclara la letra: el color queda por detras y el texto resalta.",
+    "notas":  "Novedades de esta version:\n- Cuentagotas en la paleta de colores: se toca un punto del documento y la paleta vuelve con ese color, listo para usarlo o dejarlo en acceso rapido.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.141",
+                          "fecha":  "07/12/2026",
+                          "cambios":  [
+                                          "Cuentagotas en la paleta de colores: se toca un punto del documento y la paleta vuelve con ese color, listo para usarlo o dejarlo en acceso rapido."
+                                      ]
+                      },
                       {
                           "version":  "0.14.140",
                           "fecha":  "06/12/2026",
@@ -119,13 +126,6 @@
                           "fecha":  "24/11/2026",
                           "cambios":  [
                                           "Vuelven los cambios de la 0.14.119 (no eran la causa del cierre en Android): modo de uso Estudio / Día a día con \"Tu día\", mover con dos dedos mientras se dibuja, trazos con menos puntos, \"Aligerar los trazos a mano\" y más fluidez en documentos muy anotados."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.121",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Android: la app se cerraba al abrirse (0.14.119 y 0.14.120). Al compilar se había colado sola una versión nueva (0.20.0) de la librería del lector de apuntes; se vuelve a la 0.19.1 y se deja fija."
                                       ]
                       }
                   ]
