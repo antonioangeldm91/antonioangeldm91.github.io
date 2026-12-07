@@ -1,11 +1,20 @@
 {
-    "version":  "0.14.141",
-    "build":  211,
+    "version":  "0.14.143",
+    "build":  213,
     "fecha":  "2026-12-07",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Cuentagotas en la paleta de colores: se toca un punto del documento y la paleta vuelve con ese color, listo para usarlo o dejarlo en acceso rapido.",
+    "notas":  "Novedades de esta version:\n- Menu \u003e Lapiz \u003e Altura del resaltado de texto: ajustado a la letra, medio, linea entera (como Word) o muy alto.\n- Resaltado de texto mas alto, como el de Word: cubre la linea entera (antes solo el cuerpo de las letras), sin pisar las lineas de arriba y abajo.\n- Cuentagotas: al tocar o arrastrar por la pagina, una burbuja ensena el color que hay debajo y su codigo; al soltar se coge ese.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.143",
+                          "fecha":  "07/12/2026",
+                          "cambios":  [
+                                          "Menu \u003e Lapiz \u003e Altura del resaltado de texto: ajustado a la letra, medio, linea entera (como Word) o muy alto.",
+                                          "Resaltado de texto mas alto, como el de Word: cubre la linea entera (antes solo el cuerpo de las letras), sin pisar las lineas de arriba y abajo.",
+                                          "Cuentagotas: al tocar o arrastrar por la pagina, una burbuja ensena el color que hay debajo y su codigo; al soltar se coge ese."
+                                      ]
+                      },
                       {
                           "version":  "0.14.141",
                           "fecha":  "07/12/2026",
@@ -119,13 +128,6 @@
                           "cambios":  [
                                           "Lápiz: nuevo ajuste \"Suavizado del trazo\" (nada / normal / mucho) en Opciones \u003e Lápiz (Premium). Y la mano ya no deja puntitos al recolocarse nada más levantar el lápiz: un trazo corto hecho con el dedo en ese instante se descarta.",
                                           "Red de seguridad: si la app se cierra por un error en Android, el motivo queda apuntado (en el registro de diagnóstico y en Descargas como \"Neptia-cierre-fecha.txt\"), sin necesidad de cable. Al publicar, la versión anterior se conserva (Drive: subcarpeta \"anterior\"; PC: COMPILADOS\\anteriores, las 3 últimas) para poder volver atrás."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.122",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Vuelven los cambios de la 0.14.119 (no eran la causa del cierre en Android): modo de uso Estudio / Día a día con \"Tu día\", mover con dos dedos mientras se dibuja, trazos con menos puntos, \"Aligerar los trazos a mano\" y más fluidez en documentos muy anotados."
                                       ]
                       }
                   ]
