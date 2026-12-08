@@ -1,11 +1,18 @@
 {
-    "version":  "0.14.143",
-    "build":  213,
-    "fecha":  "2026-12-07",
+    "version":  "0.14.144",
+    "build":  214,
+    "fecha":  "2026-12-08",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Menu \u003e Lapiz \u003e Altura del resaltado de texto: ajustado a la letra, medio, linea entera (como Word) o muy alto.\n- Resaltado de texto mas alto, como el de Word: cubre la linea entera (antes solo el cuerpo de las letras), sin pisar las lineas de arriba y abajo.\n- Cuentagotas: al tocar o arrastrar por la pagina, una burbuja ensena el color que hay debajo y su codigo; al soltar se coge ese.",
+    "notas":  "Novedades de esta version:\n- Al escribir un texto: la flecha de atras, tocar fuera o Cancelar ya no lo cierran sin mas si has escrito algo; pregunta si descartar, aceptar o seguir escribiendo.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.144",
+                          "fecha":  "08/12/2026",
+                          "cambios":  [
+                                          "Al escribir un texto: la flecha de atras, tocar fuera o Cancelar ya no lo cierran sin mas si has escrito algo; pregunta si descartar, aceptar o seguir escribiendo."
+                                      ]
+                      },
                       {
                           "version":  "0.14.143",
                           "fecha":  "07/12/2026",
@@ -120,14 +127,6 @@
                           "fecha":  "24/11/2026",
                           "cambios":  [
                                           "Barra de herramientas: nuevo botón \"Añadir\" que reúne Imagen, Texto, Formas, Bloques y Enlazar (ya no ocupan un botón cada uno; se pueden volver a poner sueltos en \"Personalizar la barra\"). \"Enlazar\" tiene icono propio, distinto del de insertar imagen."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.124",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Lápiz: nuevo ajuste \"Suavizado del trazo\" (nada / normal / mucho) en Opciones \u003e Lápiz (Premium). Y la mano ya no deja puntitos al recolocarse nada más levantar el lápiz: un trazo corto hecho con el dedo en ese instante se descarta.",
-                                          "Red de seguridad: si la app se cierra por un error en Android, el motivo queda apuntado (en el registro de diagnóstico y en Descargas como \"Neptia-cierre-fecha.txt\"), sin necesidad de cable. Al publicar, la versión anterior se conserva (Drive: subcarpeta \"anterior\"; PC: COMPILADOS\\anteriores, las 3 últimas) para poder volver atrás."
                                       ]
                       }
                   ]
