@@ -1,11 +1,18 @@
 {
-    "version":  "0.14.144",
-    "build":  214,
+    "version":  "0.14.145",
+    "build":  215,
     "fecha":  "2026-12-08",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Al escribir un texto: la flecha de atras, tocar fuera o Cancelar ya no lo cierran sin mas si has escrito algo; pregunta si descartar, aceptar o seguir escribiendo.",
+    "notas":  "Novedades de esta version:\n- Enlazar: nueva opcion \"Otra frase o palabra de este documento\". Se marca el destino donde este y al tocar el enlace salta justo ahi, lo deja resaltado unos segundos y ofrece Volver.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.145",
+                          "fecha":  "08/12/2026",
+                          "cambios":  [
+                                          "Enlazar: nueva opcion \"Otra frase o palabra de este documento\". Se marca el destino donde este y al tocar el enlace salta justo ahi, lo deja resaltado unos segundos y ofrece Volver."
+                                      ]
+                      },
                       {
                           "version":  "0.14.144",
                           "fecha":  "08/12/2026",
@@ -120,13 +127,6 @@
                           "cambios":  [
                                           "\"Añadir\" incluye también el Recorte de la página y la Grabación de audio; los botones de grabar, insertar imagen y recorte ya no están en la barra de arriba (el contador rojo sigue viéndose mientras se graba, y vuelven arriba si quitas \"Añadir\" de la barra).",
                                           "Recortar imagen (Premium): en Añadir \u003e \"Figura recortada\" eliges una imagen y la recortas antes de ponerla; o selecciona una imagen ya puesta y toca \"Recortar\". Silueta: rodeas a mano la figura y se queda solo eso, sin el fondo. Fondo liso: tocas el blanco (o un color) y desaparece. Se puede acercar, deshacer cada paso y, ya en la página, Deshacer devuelve la imagen original."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.125",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "Barra de herramientas: nuevo botón \"Añadir\" que reúne Imagen, Texto, Formas, Bloques y Enlazar (ya no ocupan un botón cada uno; se pueden volver a poner sueltos en \"Personalizar la barra\"). \"Enlazar\" tiene icono propio, distinto del de insertar imagen."
                                       ]
                       }
                   ]
