@@ -1,11 +1,20 @@
 {
-    "version":  "0.14.145",
-    "build":  215,
-    "fecha":  "2026-12-08",
+    "version":  "0.14.146",
+    "build":  216,
+    "fecha":  "2026-12-09",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Enlazar: nueva opcion \"Otra frase o palabra de este documento\". Se marca el destino donde este y al tocar el enlace salta justo ahi, lo deja resaltado unos segundos y ofrece Volver.",
+    "notas":  "Novedades de esta version:\n- Actualizar con su version nueva (menu del documento en la biblioteca): ahora empareja el texto ENTERO de las dos versiones, no pagina con pagina. Si la nueva trae texto anadido entre medias y lo de detras cambia de pagina, cada subrayado, nota y dibujo va a donde esta ahora su texto.\n- Actualizar con su version nueva: los subrayados de varias lineas ya no crecen, los enlaces a pagina se corrigen, y al acabar dice cuantas marcas estan en su texto, cuantas cerca y que paginas revisar.\n- Actualizar con su version nueva: la version nueva puede ser tambien un Word, un texto o una hoja de calculo (se pasa a PDF).",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.146",
+                          "fecha":  "09/12/2026",
+                          "cambios":  [
+                                          "Actualizar con su version nueva (menu del documento en la biblioteca): ahora empareja el texto ENTERO de las dos versiones, no pagina con pagina. Si la nueva trae texto anadido entre medias y lo de detras cambia de pagina, cada subrayado, nota y dibujo va a donde esta ahora su texto.",
+                                          "Actualizar con su version nueva: los subrayados de varias lineas ya no crecen, los enlaces a pagina se corrigen, y al acabar dice cuantas marcas estan en su texto, cuantas cerca y que paginas revisar.",
+                                          "Actualizar con su version nueva: la version nueva puede ser tambien un Word, un texto o una hoja de calculo (se pasa a PDF)."
+                                      ]
+                      },
                       {
                           "version":  "0.14.145",
                           "fecha":  "08/12/2026",
@@ -119,14 +128,6 @@
                           "fecha":  "25/11/2026",
                           "cambios":  [
                                           "Buscar en el documento: al tocar un resultado, la vista baja hasta la frase encontrada aunque esté al final de la página (antes se quedaba al principio). Igual al ir a una respuesta de \"Preguntar al documento\"."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.126",
-                          "fecha":  "24/11/2026",
-                          "cambios":  [
-                                          "\"Añadir\" incluye también el Recorte de la página y la Grabación de audio; los botones de grabar, insertar imagen y recorte ya no están en la barra de arriba (el contador rojo sigue viéndose mientras se graba, y vuelven arriba si quitas \"Añadir\" de la barra).",
-                                          "Recortar imagen (Premium): en Añadir \u003e \"Figura recortada\" eliges una imagen y la recortas antes de ponerla; o selecciona una imagen ya puesta y toca \"Recortar\". Silueta: rodeas a mano la figura y se queda solo eso, sin el fondo. Fondo liso: tocas el blanco (o un color) y desaparece. Se puede acercar, deshacer cada paso y, ya en la página, Deshacer devuelve la imagen original."
                                       ]
                       }
                   ]
