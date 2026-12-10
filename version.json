@@ -1,11 +1,19 @@
 {
-    "version":  "0.14.148",
-    "build":  218,
+    "version":  "0.14.150",
+    "build":  220,
     "fecha":  "2026-12-10",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Actualizar con su version nueva: las notas, textos anadidos, flechas e iconos que estan juntos se mueven juntos (un texto, su flecha y su recuadro no se separan) y, si en la version nueva caen encima de texto, se apartan al hueco libre mas cercano.\n- Actualizar con su version nueva: un resaltado ya no queda en trocitos sueltos; se rehace de una pieza sobre su texto.\n- Actualizar con su version nueva: las rayas de subrayar (subrayado recto, ondulado, doble, lineas y trazos a mano casi rectos) ya no se mueven en bloque: se rehacen bajo las mismas palabras, y si ahora ocupan dos lineas, una raya en cada una.\n- Actualizar con su version nueva: las notas y textos del margen ya no quedan fuera de la hoja si la version nueva tiene los margenes mas estrechos.",
+    "notas":  "Novedades de esta version:\n- Sincronizacion: lo que hace (y por que no sincroniza cuando no lo hace) queda apuntado con su hora en el registro de la app, junto con los cambios de la ventana a segundo plano.\n- Papelera: lo que se borra en la biblioteca (documentos y carpetas) ya no se pierde; va a la carpeta \"Papelera\", que se sincroniza con Google Drive (alli se ve como una carpeta mas) y en la app solo se ve en menu \u003e Papelera. Se guarda 30 dias con sus subrayados, notas, color y etiquetas; pasado el mes se elimina del todo (en Drive, a su papelera).",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.150",
+                          "fecha":  "10/12/2026",
+                          "cambios":  [
+                                          "Sincronizacion: lo que hace (y por que no sincroniza cuando no lo hace) queda apuntado con su hora en el registro de la app, junto con los cambios de la ventana a segundo plano.",
+                                          "Papelera: lo que se borra en la biblioteca (documentos y carpetas) ya no se pierde; va a la carpeta \"Papelera\", que se sincroniza con Google Drive (alli se ve como una carpeta mas) y en la app solo se ve en menu \u003e Papelera. Se guarda 30 dias con sus subrayados, notas, color y etiquetas; pasado el mes se elimina del todo (en Drive, a su papelera)."
+                                      ]
+                      },
                       {
                           "version":  "0.14.148",
                           "fecha":  "10/12/2026",
@@ -124,13 +132,6 @@
                                           "Corregido: en el Centro de estudio, los botones \"Todo el tema\" y \"Mis subrayados\" salían en blanco, sin texto.",
                                           "Más directo: con Mover, toca un texto, una imagen, una forma o una tabla y queda seleccionado (con sus tiradores) sin cambiar a Seleccionar; al tocar fuera vuelves a Mover. Y al poner una imagen queda ya seleccionada para colocarla, y al tocar fuera vuelves a la herramienta que tenías. Se puede quitar en Ver \u003e \"Tocar para seleccionar\".",
                                           "Nuevo panel de funciones: el botón de los tres puntos (o Ctrl+K) ya no abre listas dentro de listas, sino todas las opciones a la vista con su icono, agrupadas por colores, con buscador, \"Últimas usadas\" y \"Favoritas\" (toca la estrella de una opción o mantenla pulsada)."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.128",
-                          "fecha":  "25/11/2026",
-                          "cambios":  [
-                                          "Editar el PDF: antes de dar por bueno un cambio de texto, un borrado o un movimiento, se comprueba que el resto de la página se sigue viendo igual. Con algunos PDF el cambio dejaba todo el texto en negrita y las imágenes en negro: ahora, si va a pasar, se deshace y el texto se cambia tapando y escribiendo encima."
                                       ]
                       }
                   ]
