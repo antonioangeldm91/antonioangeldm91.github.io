@@ -1,11 +1,21 @@
 {
-    "version":  "0.14.146",
-    "build":  216,
-    "fecha":  "2026-12-09",
+    "version":  "0.14.148",
+    "build":  218,
+    "fecha":  "2026-12-10",
     "url":  "https://drive.google.com/drive/folders/1aubPnziODYQP3fhZa7wPzX-sCV2cetpR?usp=sharing",
-    "notas":  "Novedades de esta version:\n- Actualizar con su version nueva (menu del documento en la biblioteca): ahora empareja el texto ENTERO de las dos versiones, no pagina con pagina. Si la nueva trae texto anadido entre medias y lo de detras cambia de pagina, cada subrayado, nota y dibujo va a donde esta ahora su texto.\n- Actualizar con su version nueva: los subrayados de varias lineas ya no crecen, los enlaces a pagina se corrigen, y al acabar dice cuantas marcas estan en su texto, cuantas cerca y que paginas revisar.\n- Actualizar con su version nueva: la version nueva puede ser tambien un Word, un texto o una hoja de calculo (se pasa a PDF).",
+    "notas":  "Novedades de esta version:\n- Actualizar con su version nueva: las notas, textos anadidos, flechas e iconos que estan juntos se mueven juntos (un texto, su flecha y su recuadro no se separan) y, si en la version nueva caen encima de texto, se apartan al hueco libre mas cercano.\n- Actualizar con su version nueva: un resaltado ya no queda en trocitos sueltos; se rehace de una pieza sobre su texto.\n- Actualizar con su version nueva: las rayas de subrayar (subrayado recto, ondulado, doble, lineas y trazos a mano casi rectos) ya no se mueven en bloque: se rehacen bajo las mismas palabras, y si ahora ocupan dos lineas, una raya en cada una.\n- Actualizar con su version nueva: las notas y textos del margen ya no quedan fuera de la hoja si la version nueva tiene los margenes mas estrechos.",
     "clave":  "AIzaSyB8UNu3iiT5c9pP640qjTrs2lQ60uzCDm8",
     "historial":  [
+                      {
+                          "version":  "0.14.148",
+                          "fecha":  "10/12/2026",
+                          "cambios":  [
+                                          "Actualizar con su version nueva: las notas, textos anadidos, flechas e iconos que estan juntos se mueven juntos (un texto, su flecha y su recuadro no se separan) y, si en la version nueva caen encima de texto, se apartan al hueco libre mas cercano.",
+                                          "Actualizar con su version nueva: un resaltado ya no queda en trocitos sueltos; se rehace de una pieza sobre su texto.",
+                                          "Actualizar con su version nueva: las rayas de subrayar (subrayado recto, ondulado, doble, lineas y trazos a mano casi rectos) ya no se mueven en bloque: se rehacen bajo las mismas palabras, y si ahora ocupan dos lineas, una raya en cada una.",
+                                          "Actualizar con su version nueva: las notas y textos del margen ya no quedan fuera de la hoja si la version nueva tiene los margenes mas estrechos."
+                                      ]
+                      },
                       {
                           "version":  "0.14.146",
                           "fecha":  "09/12/2026",
@@ -121,13 +131,6 @@
                           "fecha":  "25/11/2026",
                           "cambios":  [
                                           "Editar el PDF: antes de dar por bueno un cambio de texto, un borrado o un movimiento, se comprueba que el resto de la página se sigue viendo igual. Con algunos PDF el cambio dejaba todo el texto en negrita y las imágenes en negro: ahora, si va a pasar, se deshace y el texto se cambia tapando y escribiendo encima."
-                                      ]
-                      },
-                      {
-                          "version":  "0.14.127",
-                          "fecha":  "25/11/2026",
-                          "cambios":  [
-                                          "Buscar en el documento: al tocar un resultado, la vista baja hasta la frase encontrada aunque esté al final de la página (antes se quedaba al principio). Igual al ir a una respuesta de \"Preguntar al documento\"."
                                       ]
                       }
                   ]
